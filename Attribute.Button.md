@@ -1,1 +1,1 @@
-Attribute.Button
+Buttons are used on functions, and allows for clickable buttons in the inspector.
