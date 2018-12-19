@@ -1,1 +1,1 @@
-Attribute.HideLabel
+Use this to hide the label of properties in the inspector.
