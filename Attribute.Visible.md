@@ -1,1 +1,1 @@
-Attribute.Visible
+Use this to show or hide irrelevant properties based on the current state of the object.
