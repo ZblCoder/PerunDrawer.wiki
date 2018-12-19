@@ -1,1 +1,1 @@
-Attribute.EnumButtons
+Draws an enum in a horizontal button group instead of a dropdown.
