@@ -1,1 +1,1 @@
-Attribute.Order
+Use this to define in which order your properties are shown.
