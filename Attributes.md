@@ -1,10 +1,12 @@
 Полный список доступных атрибутов
 
-| Таблицы       | Это                | Круто |
-| ------------- |:------------------:| -----:|
-| столбец 3     | выровнен вправо    | $1600 |
-| столбец 2     | выровнен по центру |   $12 |
-| зебра-строки  | прикольные         |    $1 |
+| Атрибут | Описание |
+| ------- |:--------:|
+| [Button](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.Button) | выровнен вправо |
+| [EnumButtons](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.EnumButtons) | выровнен по центру |
+| [HideLabel](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.HideLabel) | прикольные |
+| [Order](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.Order) | Это |
+| [Visible](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.Visible) | Это |
 
 | Атрибут | Описание |
 |[Button](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.Button)| |
