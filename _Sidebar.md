@@ -1,4 +1,4 @@
-**Attributes**
+**[Attributes](https://github.com/ZblCoder/PerunDrawer/wiki/Attributes)**
 * [Button](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.Button)
 * [EnumButtons](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.EnumButtons)
 * [HideLabel](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.HideLabel)
