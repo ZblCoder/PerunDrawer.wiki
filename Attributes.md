@@ -1,7 +1,6 @@
 Полный список доступных атрибутов
 
 | Атрибут | Описание |
-| ------- |:--------:|
 | [Button](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.Button) | Кнопка вызова метода |
 | [EnumButtons](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.EnumButtons) | Варианты перечисления в виде кнопок |
 | [HideLabel](https://github.com/ZblCoder/PerunDrawer/wiki/Attribute.HideLabel) | Скрыть метку |
