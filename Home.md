@@ -1,8 +1,14 @@
+PerunDrawer - это плагин для Unity, который облегчает работу с инспектором и списками в нем.
+
 Стандартный инспектор скрипта:
 
 ![Default unity list](https://github.com/ZblCoder/PerunDrawer/blob/wiki/wiki/Main_DefaultList.png)
 
 Отображение инспектора с плагином PerunDrawer:
+* Перетаскивать элементов списка при помощи DragAndDrop внутри списка или между разными списками;
+* Добавление нового элемента одним кликом;
+* Настройка выводи при помощи одних атрибутов, без написания отдельных классов;
+* Поддержка перечислений с битовой маской и отображением в виде переключающихся кнопок;
 
 ![Perun list](https://github.com/ZblCoder/PerunDrawer/blob/wiki/wiki/Main_PerunList.png)
 
