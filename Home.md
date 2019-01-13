@@ -4,7 +4,7 @@
 | [PerunDemo] | ![Perun list](https://github.com/ZblCoder/PerunDrawer/blob/wiki/wiki/Main_PerunList.png) |
 
 [PerunDemo]: 
-```charp
+```csharp
 public class PerunDraverDemo : MonoBehaviour
 {
     [Flags]
