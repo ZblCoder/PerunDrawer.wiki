@@ -1,9 +1,3 @@
-| Код | Результат |
-| -- | -- |
-| ``` Default unity list ``` | ![Default unity list](https://github.com/ZblCoder/PerunDrawer/blob/wiki/wiki/Main_DefaultList.png) |
-| [PerunDemo] | ![Perun list](https://github.com/ZblCoder/PerunDrawer/blob/wiki/wiki/Main_PerunList.png) |
-
-[PerunDemo]: 
 ```csharp
 public class PerunDraverDemo : MonoBehaviour
 {
@@ -28,4 +22,7 @@ public class PerunDraverDemo : MonoBehaviour
     public List<Item> ItemList;
 }
 ```
-
+Стандартный инспектор скрипта:
+![Default unity list](https://github.com/ZblCoder/PerunDrawer/blob/wiki/wiki/Main_DefaultList.png)
+Отображение инспектора с плагином PerunDrawer:
+![Perun list](https://github.com/ZblCoder/PerunDrawer/blob/wiki/wiki/Main_PerunList.png)
